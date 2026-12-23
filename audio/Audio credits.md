@@ -24,7 +24,7 @@
 |Hexagon Force|Waterflame|ElAngel378|
 |Blast Processing|Waterflame|milkywaydotmoe|
 |Theory of Everything 2|DJ-Nate|Sotos_24 & ziqiangao|
-|The Challenge|RobTop|Xamix|
+|Random Song 06|RobTop|Xamix|
 
 ## Custom Music
 
@@ -44,4 +44,5 @@
 |Fire Aura|Kid2Will|Sotos_24|
 |Stereo Madness 2|Forever Bound|okujassu|
 |Infernoplex|Dimrain47|Orionconstel|
-|Snow!|Waterflame|Sotos_24
+|Snow!|Waterflame|Sotos_24|
+|Infiltration|ParagonX9|Sotos_24|
