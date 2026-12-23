@@ -47,7 +47,8 @@ ROM_DATA char *sound_test_songs_names[] = {
     "DEATH MOON",
     "FINAL BATTLE",
     "FIRE AURA (SLOW)",
-    "INFERNO",
+	"INFERNOPLEX",
+	"INFILTRATION",
     "EVERY END"
 };
 
@@ -87,6 +88,7 @@ ROM_DATA char *sound_test_song_files[] = {
     "FINALBATTLE.XM",
     "FAURA_SLOW.XM",
     "INFERNO.XM",
+	"INFIL.XM",
     "EVERYEND.XM"
 };
 
@@ -126,6 +128,7 @@ ROM_DATA u16 sound_test_song_ids[] = {
     MOD_FINALBATTLE,
     MOD_FAURA_SLOW,
     MOD_INFERNO,
+	MOD_INFIL,
     MOD_EVERYEND
 };
 
